@@ -6,6 +6,12 @@ This project analyzes ATM maintenance data using Python and Pandas and generates
 
 The project uses synthetic maintenance records to demonstrate data analysis, data quality assessment, and automated Excel reporting.
 
+## Dashboard Preview
+
+The following image shows the generated Excel dashboard:
+
+![ATM Maintenance Dashboard](images/dashboard-preview.png)
+
 ## Key Features
 
 - Generate a reproducible synthetic dataset containing 1,200 maintenance records.
@@ -45,6 +51,7 @@ The program generates an Excel workbook containing:
 - **Summary:** KPI cards and a data quality chart.
 - **Maintenance Report:** Detailed maintenance data analysis.
 - **Chart Data:** Source data used for visualization.
+
 
 ## Requirements
 
